@@ -2,8 +2,9 @@
 
 A simple project skeleton generator with key-value substitution.
 
-|---------+--------------------------------------------------------|
+|---------+-------------------------------------------------------|
 | source  | git:https://github.com/stacksmith/trivial-project.git |
-| commit  | 9e3fe23                                                |
-| systems | trivial-project                                        |
-|---------+--------------------------------------------------------|
+| commit  | 5c0e012                                               |
+| systems | trivial-project                                       |
+|---------+-------------------------------------------------------|
+--|
