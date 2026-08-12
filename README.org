@@ -8,3 +8,4 @@ A simple project skeleton generator with key-value substitution.
 | systems | trivial-project                                       |
 |---------+-------------------------------------------------------|
 --|
+ 
